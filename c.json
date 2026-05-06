@@ -1,0 +1,8 @@
+{
+  "client_id": "https://raw.githubusercontent.com/thebettermay/cimd/main/c.json",
+  "client_name": "CIMD Test",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "redirect_uris": ["http://localhost:8080/callback"],
+  "token_endpoint_auth_method": "none",
+  "application_type": "web"
+}
